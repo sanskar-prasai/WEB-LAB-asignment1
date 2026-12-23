@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>My Portfolio</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sanskar Prasai</h1>
+        <p>Computer Engineering Student | Web Developer</p>
+
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#education">Education</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#interests">Interests</a> |
+            <a href="#contact">Contact</a> |
+            <a href="#register">Register</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- About Section -->
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="profile.png" alt="My profile photo" width="150">
+
+            <p>
+                Hello! My name is Sanskar. I am a Computer Engineering
+                student interested in programming, web development,
+                artificial intelligence and technology.
+            </p>
+
+
+
+            <h3>My Skills</h3>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>OOP</li>
+                <li>C/C++</li>
+            </ul>
+        </section>
+
+
+        <!-- Education Section -->
+
+        <section id="education">
+            <h2>My Education</h2>
+
+            <table border="1">
+
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>SEE</td>
+                        <td>MODERN INDIAN SCHOOL</td>
+                        <td>2021</td>
+                    </tr>
+
+                    <tr>
+                        <td>+2</td>
+                        <td>KMC</td>
+                        <td>2023</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bachelor</td>
+                        <td>Advanced College of Engineering and Management</td>
+                        <td>2024- Present</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+
+        <!-- Projects Section -->
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="cards">
+            <article>
+                <h3>Portfolio Website</h3>
+                <p>A personal website to showcase my skills and projects.</p>
+            </article>
+
+            <article>
+                <h3>Student Management System</h3>
+                <p>A system to manage student records and information.</p>
+            </article>
+
+            <article>
+                <h3>YouTube Trending Prediction</h3>
+                <p>A machine learning project to predict trending videos.</p>
+            </article>
+        </div>
+        </section>
+
+
+        <!-- Interests Section -->
+
+        <section id="interests">
+            <h2>My Interests</h2>
+
+            <h3>My Hobbies</h3>
+
+            <ul>
+                <li>Playing Football</li>
+                <li>Learning Programming</li>
+                <li>Acting and Public Speaking</li>
+                <li>Exploring New Technologies</li>
+            </ul>
+
+            <h3>My Goals for This Semester</h3>
+
+            <ol>
+                <li>Improve my web development skills.</li>
+                <li>Learn database management systems.</li>
+                <li>Build a practical software project.</li>
+            </ol>
+        </section>
+
+
+        <!-- Contact Section -->
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone"
+                       pattern="[0-9]{10}" maxlength="10" required>
+                <br><br>
+
+                <fieldset>
+                    <legend>Gender</legend>
+
+                    <input type="radio" id="male" name="gender"
+                           value="Male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender"
+                           value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender"
+                           value="Other">
+                    <label for="other">Other</label>
+                </fieldset>
+
+                <br>
+
+                <label for="program">Program:</label>
+
+                <select id="program" name="program" required>
+                    <option value="">-- Select --</option>
+                    <option value="Computer Engineering">Computer Engineering</option>
+                    <option value="Civil Engineering">Civil Engineering</option>
+                    <option value="Electrical Engineering">Electrical Engineering</option>
+                </select>
+
+                <br><br>
+
+                <fieldset>
+                    <legend>Interests</legend>
+
+                    <input type="checkbox" id="coding"
+                           name="interests" value="Coding">
+                    <label for="coding">Coding</label>
+
+                    <input type="checkbox" id="sports"
+                           name="interests" value="Sports">
+                    <label for="sports">Sports</label>
+
+                    <input type="checkbox" id="robotics"
+                           name="interests" value="Robotics">
+                    <label for="robotics">Robotics</label>
+                </fieldset>
+
+                <br>
+
+                <label for="message">Message:</label>
+                <br>
+
+                <textarea id="message" name="message"
+                          rows="5" cols="30"></textarea>
+
+                <br><br>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+
+        <!-- Register Section -->
+
+        <section id="register">
+            <h2>Register</h2>
+
+            <form action="#" method="post">
+
+                <label for="regname">Full Name:</label>
+                <input type="text" id="regname" name="regname" required>
+                <br><br>
+
+                <label for="regemail">Email:</label>
+                <input type="email" id="regemail" name="regemail" required>
+                <br><br>
+
+                <button type="submit">Register</button>
+
+            </form>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer>
+        <p>&copy; 2026 Sanskar. All rights reserved.</p>
+
+        <a href="#top">Back to top</a>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+/* hahahahaha */
+/* Box */
+* {
+    box-sizing: border-box;
+}
+/*body */
+body {
+    font-family: "Roman", Arial;
+    line-height: 1.6;
+    margin: 0;
+    background-color: #3ebabc58;
+    color: #0a0a0a;
+}
+
+h1, h2, h3 {
+    color: #1f3a5f;
+    
+}
+
+/* Header and navigation */
+header {
+    background-color: #6ca1eb;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: #2f5a8f;
+}
+
+/* Main content */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* Project cards */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 16px;
+}
+
+article {
+    flex: 1 1 220px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+article:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Forms */
+form label {
+    display: block;
+    margin-top: 12px;
+}
+
+form input,
+form textarea,
+form select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #1f3a5f;
+    outline: 2px solid #2f5a8f;
+}
+
+button {
+    margin-top: 14px;
+    padding: 10px 22px;
+    background-color: #1f3a5f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2f5a8f;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #ddd;
+}
+@media(max-width:900px){
+    button{
+   display:block;
+    color:white;
+    background-color : #f0062d;
+    border: none;
+    padding: 5px 5px
+}
+}
